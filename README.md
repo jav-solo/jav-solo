@@ -16,10 +16,11 @@ Here are some ideas to get you started:
 # Welcome to the GitHub page of Jav Solo
 
 ### Currently working on
-- Freelancing & consulting
+- Building cool apps at Lagniapps Studio
 
 ### Projects
-- Hand App
+- Hand
+- Limber Up!
 - Unannounced SpriteKit game 👾🤓
 
 ### Languages coded
