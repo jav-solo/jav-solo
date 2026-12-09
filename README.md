@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 # Welcome to the GitHub page of Jav Solo
 
 ### Currently working on
-- Building cool apps at Lagniapps Studio
+- Building apps & games at Lagniapps Studio
 
 ### Projects
 - Hand
