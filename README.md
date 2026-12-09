@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 ### Projects
 - Hand
 - Limber Up!
-- Unannounced SpriteKit game 👾🤓
+- Vision OS Game 🥽
 
 ### Languages coded
 - Swift
